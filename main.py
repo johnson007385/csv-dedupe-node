@@ -22,6 +22,11 @@ while (start < text.length) {
 writeFileSync(`/output/${id}.out`, out.length ? out.join('\n') + '\n' : '');
 '''
 
-os.makedirs('/output', exist_ok=True)
-with open('/output/entry.txt', 'w', encoding='utf-8') as f:
-    f.write(ENTRY)
+def main():
+    os.makedirs('/output', exist_ok=True)
+    with open('/output/entry.txt', 'w', encoding='utf-8') as f:
+        f.write(ENTRY)
+
+
+if __name__ == '__main__':
+    main()
